@@ -1,0 +1,51 @@
+{
+  "target_breaker": "Q23",
+  "max_current": 1.05980140225704,
+  "max_off_breakers": [
+    "Q6"
+  ],
+  "min_current": 1.015610485355122,
+  "min_off_breakers": [
+    "Q3"
+  ],
+  "execution_time": 53.13536715507507,
+  "total_combinations": 15,
+  "analyzed_combinations": 15,
+  "all_results": [
+    {
+      "current": 1.05980140225704,
+      "off_breakers": [
+        "Q6"
+      ],
+      "combo_index": 13
+    },
+    {
+      "current": 1.0402493496633796,
+      "off_breakers": [
+        "Q22"
+      ],
+      "combo_index": 14
+    },
+    {
+      "current": 1.0400907410175126,
+      "off_breakers": [
+        "Q24"
+      ],
+      "combo_index": 1
+    },
+    {
+      "current": 1.0346240726038105,
+      "off_breakers": [
+        "Q7"
+      ],
+      "combo_index": 15
+    },
+    {
+      "current": 1.0343133301491563,
+      "off_breakers": [
+        "Q38"
+      ],
+      "combo_index": 11
+    }
+  ]
+}
